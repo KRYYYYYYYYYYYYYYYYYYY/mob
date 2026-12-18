@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T06:02:41.176283+00:00",
+  "generated_at_utc": "2026-12-18T12:04:33.279644+00:00",
   "profile": {
     "server_stats_enabled": false,
     "server_stats_identifier_mode": "uuid",
@@ -8,13 +8,15 @@
   },
   "summary_codes": {
     "ip-block": 12,
-    "wl-deny": 5
+    "wl-deny": 14,
+    "probable-provider-dpi": 3,
+    "tcp-open-but-l7-block": 3
   },
-  "tree_count": 34,
+  "tree_count": 44,
   "tree": [
     {
-      "base": "vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?&security=reality&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA&sid=4b198dc3bfffb7af&fp=qq&sni=max.ru&type=tcp&headerType=none&host=max.ru&path=%2F",
-      "host": "82.202.182.32",
+      "base": "vless://9fd5cf47-0205-47ea-944c-38194b0a5db4@178.176.128.203:443?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3A%7B%22Accept%22%3A%22application%2Foctet-stream%3Bq%3D1.0%2C%2A%2F%2A%3Bq%3D0.5%22%2C%22Accept-Language%22%3A%22ru-RU%2Cru%3Bq%3D0.8%2Cen%3Bq%3D0.5%22%2C%22Cache-Control%22%3A%22no-store%2C%2Bmax-age%3D0%22%2C%22Origin%22%3A%22https%3A%2F%2Fpageindex.velvetinfinity.site%22%2C%22Referer%22%3A%22https%3A%2F%2Fpageindex.velvetinfinity.site%2F%22%2C%22Sec-Fetch-Dest%22%3A%22empty%22%2C%22Sec-Fetch-Mode%22%3A%22cors%22%2C%22Sec-Fetch-Site%22%3A%22same-origin%22%2C%22User-Agent%22%3A%22Mozilla%2F5.0%2B%28Windows%2BNT%2B10.0%3B%2BWin64%3B%2Bx64%29%2BAppleWebKit%2F537.36%2B%28KHTML%2C%2Blike%2BGecko%29%2BChrome%2F151.0.0.0%2BSafari%2F537.36%22%7D%2C%22xPaddingBytes%22%3A%22128-256%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22x_padding%22%2C%22xPaddingHeader%22%3A%22X-Padding%22%2C%22xPaddingPlacement%22%3A%22cookie%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22sessionIDPlacement%22%3A%22query%22%2C%22sessionIDKey%22%3A%22sid%22%2C%22sessionIDTable%22%3A%22abcefgjkmnpqrstuwxyz234567%22%2C%22sessionIDLength%22%3A%2228-32%22%2C%22seqPlacement%22%3A%22query%22%2C%22seqKey%22%3A%22part%22%2C%22uplinkDataPlacement%22%3A%22cookie%22%2C%22uplinkDataKey%22%3A%22x_data%22%2C%22uplinkChunkSize%22%3A%222048%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221536%22%2C%22scMinPostsIntervalMs%22%3A%2260-75%22%2C%22scMaxBufferedPosts%22%3A100%2C%22scStreamUpServerSecs%22%3A%2275-210%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%220%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=firefox&host=pageindex.velvetinfinity.site&mode=packet-up&path=%2Freview%2Ffield-notes%2F&security=tls&sni=pageindex.velvetinfinity.site&type=xhttp",
+      "host": "178.176.128.203",
       "tcp_ok": false,
       "l7_ok": false,
       "ip_echo_ok": false,
@@ -25,15 +27,12 @@
     {
       "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=edge&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws",
       "host": "185.86.145.118",
-      "tcp_ok": true,
-      "l7_ok": true,
-      "ip_echo_ok": true,
-      "server_stats_ok": true,
-      "confidence": 90,
-      "latency_ms": 475,
-      "server_stats": {
-        "enabled": false
-      }
+      "tcp_ok": false,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 5,
+      "reason": "tcp_closed_or_filtered"
     },
     {
       "base": "vless://67e68684-71ff-44b6-8faf-31d1b2db30a9@185.86.147.211:443?security=tls&sni=drawtogether.quest&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fcheckout%2Fstep%2Fs7vRy2cYUEMS",
@@ -43,59 +42,7 @@
       "ip_echo_ok": true,
       "server_stats_ok": true,
       "confidence": 90,
-      "latency_ms": 350,
-      "server_stats": {
-        "enabled": false
-      }
-    },
-    {
-      "base": "vless://950fd4e4-b7ca-490a-83e6-60d136b5d816@5.188.118.39:443?security=tls&sni=fern39.pocketfern.top&alpn=http%2F1.1&fp=firefox&type=ws&host=fern39.pocketfern.top&path=%2Fapi%2Ffern%2Ff39-fi",
-      "host": "5.188.118.39",
-      "tcp_ok": true,
-      "l7_ok": true,
-      "ip_echo_ok": true,
-      "server_stats_ok": true,
-      "confidence": 90,
-      "latency_ms": 324,
-      "server_stats": {
-        "enabled": false
-      }
-    },
-    {
-      "base": "vless://d4a20d8d-f830-4ba6-b880-f244de685d81@185.86.145.72:10457?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FF-mo43uZArQd7CodD1as9_KmFz64duQasfvwA2MxDo&security=reality&sid=8d42f0ec6d097c55&sni=id.yandex.ru&type=raw",
-      "host": "185.86.145.72",
-      "tcp_ok": true,
-      "l7_ok": true,
-      "ip_echo_ok": true,
-      "server_stats_ok": true,
-      "confidence": 90,
-      "latency_ms": 327,
-      "server_stats": {
-        "enabled": false
-      }
-    },
-    {
-      "base": "vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?encryption=none&headerType=&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA&security=reality&sid=4b198dc3bfffb7af&sni=max.ru&spx=%2F&type=tcp&fp=ios",
-      "host": "82.202.182.32",
-      "tcp_ok": true,
-      "l7_ok": true,
-      "ip_echo_ok": true,
-      "server_stats_ok": true,
-      "confidence": 90,
-      "latency_ms": 307,
-      "server_stats": {
-        "enabled": false
-      }
-    },
-    {
-      "base": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev",
-      "host": "185.105.91.243",
-      "tcp_ok": true,
-      "l7_ok": true,
-      "ip_echo_ok": true,
-      "server_stats_ok": true,
-      "confidence": 90,
-      "latency_ms": 335,
+      "latency_ms": 274,
       "server_stats": {
         "enabled": false
       }
@@ -108,20 +55,7 @@
       "ip_echo_ok": true,
       "server_stats_ok": true,
       "confidence": 90,
-      "latency_ms": 334,
-      "server_stats": {
-        "enabled": false
-      }
-    },
-    {
-      "base": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev&fp=safari",
-      "host": "185.105.91.243",
-      "tcp_ok": true,
-      "l7_ok": true,
-      "ip_echo_ok": true,
-      "server_stats_ok": true,
-      "confidence": 90,
-      "latency_ms": 312,
+      "latency_ms": 353,
       "server_stats": {
         "enabled": false
       }
@@ -134,20 +68,33 @@
       "ip_echo_ok": true,
       "server_stats_ok": true,
       "confidence": 90,
-      "latency_ms": 300,
+      "latency_ms": 309,
       "server_stats": {
         "enabled": false
       }
     },
     {
-      "base": "vless://6b70bbb7-58ac-466e-b395-ce508bac60f3@46.42.191.157:443?encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%2216-64%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_token%22%2C%22xPaddingHeader%22%3A%22X-Signature%22%2C%22xPaddingPlacement%22%3A%22query%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Atrue%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2250-150%22%2C%22scMaxBufferedPosts%22%3A50%2C%22scStreamUpServerSecs%22%3A%2260-180%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=chrome&host=6710dbba-a8d2-4917-9745-ee2ea43883b8.selcdn.net&path=%2Fapi%2Fv1%2Fassets&security=tls&sni=6710dbba-a8d2-4917-9745-ee2ea43883b8.selcdn.net&type=xhttp",
-      "host": "46.42.191.157",
+      "base": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev",
+      "host": "185.105.91.243",
       "tcp_ok": true,
       "l7_ok": true,
       "ip_echo_ok": true,
       "server_stats_ok": true,
       "confidence": 90,
-      "latency_ms": 309,
+      "latency_ms": 289,
+      "server_stats": {
+        "enabled": false
+      }
+    },
+    {
+      "base": "vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@82.202.182.32:5269?encryption=none&headerType=&pbk=meI7RA9FgxL1yjJsbJBehEKoB2Z1ra4hyYJso9qtmFA&security=reality&sid=4b198dc3bfffb7af&sni=max.ru&spx=%2F&type=tcp&fp=ios",
+      "host": "82.202.182.32",
+      "tcp_ok": true,
+      "l7_ok": true,
+      "ip_echo_ok": true,
+      "server_stats_ok": true,
+      "confidence": 90,
+      "latency_ms": 279,
       "server_stats": {
         "enabled": false
       }
@@ -160,7 +107,20 @@
       "ip_echo_ok": true,
       "server_stats_ok": true,
       "confidence": 90,
-      "latency_ms": 299,
+      "latency_ms": 275,
+      "server_stats": {
+        "enabled": false
+      }
+    },
+    {
+      "base": "vless://bf14dc50-e9f2-49fd-8642-620446edeafb@185.105.91.243:443?encryption=none&security=tls&sni=v9-eim.pages.dev&type=ws&path=%2F&host=v9-eim.pages.dev&fp=safari",
+      "host": "185.105.91.243",
+      "tcp_ok": true,
+      "l7_ok": true,
+      "ip_echo_ok": true,
+      "server_stats_ok": true,
+      "confidence": 90,
+      "latency_ms": 295,
       "server_stats": {
         "enabled": false
       }
@@ -173,20 +133,7 @@
       "ip_echo_ok": true,
       "server_stats_ok": true,
       "confidence": 90,
-      "latency_ms": 1335,
-      "server_stats": {
-        "enabled": false
-      }
-    },
-    {
-      "base": "vless://9fd5cf47-0205-47ea-944c-38194b0a5db4@178.176.128.203:443?alpn=h2%2Chttp%2F1.1&encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3A%7B%22Accept%22%3A%22application%2Foctet-stream%3Bq%3D1.0%2C%2A%2F%2A%3Bq%3D0.5%22%2C%22Accept-Language%22%3A%22ru-RU%2Cru%3Bq%3D0.8%2Cen%3Bq%3D0.5%22%2C%22Cache-Control%22%3A%22no-store%2C%2Bmax-age%3D0%22%2C%22Origin%22%3A%22https%3A%2F%2Fpageindex.velvetinfinity.site%22%2C%22Referer%22%3A%22https%3A%2F%2Fpageindex.velvetinfinity.site%2F%22%2C%22Sec-Fetch-Dest%22%3A%22empty%22%2C%22Sec-Fetch-Mode%22%3A%22cors%22%2C%22Sec-Fetch-Site%22%3A%22same-origin%22%2C%22User-Agent%22%3A%22Mozilla%2F5.0%2B%28Windows%2BNT%2B10.0%3B%2BWin64%3B%2Bx64%29%2BAppleWebKit%2F537.36%2B%28KHTML%2C%2Blike%2BGecko%29%2BChrome%2F151.0.0.0%2BSafari%2F537.36%22%7D%2C%22xPaddingBytes%22%3A%22128-256%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22x_padding%22%2C%22xPaddingHeader%22%3A%22X-Padding%22%2C%22xPaddingPlacement%22%3A%22cookie%22%2C%22xPaddingMethod%22%3A%22%22%2C%22uplinkHTTPMethod%22%3A%22GET%22%2C%22sessionIDPlacement%22%3A%22query%22%2C%22sessionIDKey%22%3A%22sid%22%2C%22sessionIDTable%22%3A%22abcefgjkmnpqrstuwxyz234567%22%2C%22sessionIDLength%22%3A%2228-32%22%2C%22seqPlacement%22%3A%22query%22%2C%22seqKey%22%3A%22part%22%2C%22uplinkDataPlacement%22%3A%22cookie%22%2C%22uplinkDataKey%22%3A%22x_data%22%2C%22uplinkChunkSize%22%3A%222048%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Afalse%2C%22scMaxEachPostBytes%22%3A%221536%22%2C%22scMinPostsIntervalMs%22%3A%2260-75%22%2C%22scMaxBufferedPosts%22%3A100%2C%22scStreamUpServerSecs%22%3A%2275-210%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%220%22%2C%22maxConnections%22%3A%220%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%220%22%2C%22hMaxReusableSecs%22%3A%220%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=firefox&host=pageindex.velvetinfinity.site&mode=packet-up&path=%2Freview%2Ffield-notes%2F&security=tls&sni=pageindex.velvetinfinity.site&type=xhttp",
-      "host": "178.176.128.203",
-      "tcp_ok": true,
-      "l7_ok": true,
-      "ip_echo_ok": true,
-      "server_stats_ok": true,
-      "confidence": 90,
-      "latency_ms": 318,
+      "latency_ms": 279,
       "server_stats": {
         "enabled": false
       }
@@ -199,33 +146,46 @@
       "ip_echo_ok": true,
       "server_stats_ok": true,
       "confidence": 90,
-      "latency_ms": 335,
+      "latency_ms": 274,
       "server_stats": {
         "enabled": false
       }
     },
     {
-      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws",
-      "host": "185.86.145.118",
+      "base": "vless://6b70bbb7-58ac-466e-b395-ce508bac60f3@46.42.191.157:443?encryption=none&extra=%7B%22host%22%3A%22%22%2C%22path%22%3A%22%22%2C%22mode%22%3A%22%22%2C%22headers%22%3Anull%2C%22xPaddingBytes%22%3A%2216-64%22%2C%22xPaddingObfsMode%22%3Atrue%2C%22xPaddingKey%22%3A%22_token%22%2C%22xPaddingHeader%22%3A%22X-Signature%22%2C%22xPaddingPlacement%22%3A%22query%22%2C%22xPaddingMethod%22%3A%22tokenish%22%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22sessionIDPlacement%22%3A%22%22%2C%22sessionIDKey%22%3A%22%22%2C%22sessionIDTable%22%3A%22%22%2C%22sessionIDLength%22%3A%220%22%2C%22seqPlacement%22%3A%22%22%2C%22seqKey%22%3A%22%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22uplinkDataKey%22%3A%22%22%2C%22uplinkChunkSize%22%3A%220%22%2C%22noGRPCHeader%22%3Afalse%2C%22noSSEHeader%22%3Atrue%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2250-150%22%2C%22scMaxBufferedPosts%22%3A50%2C%22scStreamUpServerSecs%22%3A%2260-180%22%2C%22serverMaxHeaderBytes%22%3A0%2C%22xmux%22%3A%7B%22maxConcurrency%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22cMaxReuseTimes%22%3A%220%22%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%2C%22hKeepAlivePeriod%22%3A0%7D%2C%22downloadSettings%22%3Anull%2C%22extra%22%3Anull%7D&fp=chrome&host=6710dbba-a8d2-4917-9745-ee2ea43883b8.selcdn.net&path=%2Fapi%2Fv1%2Fassets&security=tls&sni=6710dbba-a8d2-4917-9745-ee2ea43883b8.selcdn.net&type=xhttp",
+      "host": "46.42.191.157",
+      "tcp_ok": true,
+      "l7_ok": true,
+      "ip_echo_ok": true,
+      "server_stats_ok": true,
+      "confidence": 90,
+      "latency_ms": 300,
+      "server_stats": {
+        "enabled": false
+      }
+    },
+    {
+      "base": "vless://950fd4e4-b7ca-490a-83e6-60d136b5d816@5.188.118.39:443?security=tls&sni=fern39.pocketfern.top&alpn=http%2F1.1&fp=firefox&type=ws&host=fern39.pocketfern.top&path=%2Fapi%2Ffern%2Ff39-fi",
+      "host": "5.188.118.39",
+      "tcp_ok": true,
+      "l7_ok": true,
+      "ip_echo_ok": true,
+      "server_stats_ok": true,
+      "confidence": 90,
+      "latency_ms": 272,
+      "server_stats": {
+        "enabled": false
+      }
+    },
+    {
+      "base": "vless://d4a20d8d-f830-4ba6-b880-f244de685d81@185.86.145.72:10457?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FF-mo43uZArQd7CodD1as9_KmFz64duQasfvwA2MxDo&security=reality&sid=8d42f0ec6d097c55&sni=id.yandex.ru&type=raw",
+      "host": "185.86.145.72",
       "tcp_ok": false,
       "l7_ok": false,
       "ip_echo_ok": false,
       "server_stats_ok": false,
       "confidence": 5,
       "reason": "dead_or_timeout"
-    },
-    {
-      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=safari&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws",
-      "host": "185.86.145.118",
-      "tcp_ok": true,
-      "l7_ok": true,
-      "ip_echo_ok": true,
-      "server_stats_ok": true,
-      "confidence": 90,
-      "latency_ms": 347,
-      "server_stats": {
-        "enabled": false
-      }
     },
     {
       "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=firefox&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws",
@@ -235,7 +195,20 @@
       "ip_echo_ok": true,
       "server_stats_ok": true,
       "confidence": 90,
-      "latency_ms": 331,
+      "latency_ms": 1369,
+      "server_stats": {
+        "enabled": false
+      }
+    },
+    {
+      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=safari&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws",
+      "host": "185.86.145.118",
+      "tcp_ok": true,
+      "l7_ok": true,
+      "ip_echo_ok": true,
+      "server_stats_ok": true,
+      "confidence": 90,
+      "latency_ms": 302,
       "server_stats": {
         "enabled": false
       }
@@ -248,14 +221,14 @@
       "ip_echo_ok": true,
       "server_stats_ok": true,
       "confidence": 90,
-      "latency_ms": 1347,
+      "latency_ms": 278,
       "server_stats": {
         "enabled": false
       }
     },
     {
-      "base": "trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=android",
-      "host": "suzdal-divan.xrent.cloud",
+      "base": "vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@45.150.36.56:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ok.ru&pbk=llRFNbZTv4poAlMhADmjF0I8FbY2_fHAZpfvAL5t1QU&sid=389af57d691b338b&fp=android",
+      "host": "45.150.36.56",
       "tcp_ok": false,
       "l7_ok": false,
       "ip_echo_ok": false,
@@ -264,8 +237,38 @@
       "reason": "tcp_closed_or_filtered"
     },
     {
-      "base": "vless://69776f37-933a-40ab-b77b-cf13dd46f6d2@service.13sub.top:2053?type=raw&security=reality&flow=xtls-rprx-vision&pbk=Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ&sid=a552d938ab06951e&sni=www.ozon.ru&fp=chrome",
-      "host": "service.13sub.top",
+      "base": "vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@45.150.36.56:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ok.ru&pbk=llRFNbZTv4poAlMhADmjF0I8FbY2_fHAZpfvAL5t1QU&sid=389af57d691b338b&fp=chrome",
+      "host": "45.150.36.56",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@45.150.36.56:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ok.ru&pbk=llRFNbZTv4poAlMhADmjF0I8FbY2_fHAZpfvAL5t1QU&sid=389af57d691b338b&fp=firefox",
+      "host": "45.150.36.56",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@45.150.36.56:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ok.ru&pbk=llRFNbZTv4poAlMhADmjF0I8FbY2_fHAZpfvAL5t1QU&sid=389af57d691b338b&fp=safari",
+      "host": "45.150.36.56",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://421aa2af-4d9b-4d1a-a1f9-4b6b1fc98ee8@37.143.15.49:443?security=tls&sni=node107.rushtaxi.ru&type=grpc&serviceName=grpc&mode=gun&fp=safari",
+      "host": "37.143.15.49",
       "tcp_ok": false,
       "l7_ok": false,
       "ip_echo_ok": false,
@@ -274,8 +277,48 @@
       "reason": "tcp_closed_or_filtered"
     },
     {
-      "base": "vless://69776f37-933a-40ab-b77b-cf13dd46f6d2@service.13sub.top:2053?type=raw&security=reality&flow=xtls-rprx-vision&pbk=Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ&sid=a552d938ab06951e&sni=www.ozon.ru&fp=qq",
-      "host": "service.13sub.top",
+      "base": "vless://6c2f5c48-5374-44d4-a53e-a267554dbf5a@sub-edge-07-1g.whitenw.net:20004?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ligastavok.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&spx=%2F&fp=chrome",
+      "host": "sub-edge-07-1g.whitenw.net",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://6c2f5c48-5374-44d4-a53e-a267554dbf5a@sub-edge-07-1g.whitenw.net:20004?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ligastavok.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&spx=%2F&fp=edge",
+      "host": "sub-edge-07-1g.whitenw.net",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://6c2f5c48-5374-44d4-a53e-a267554dbf5a@sub-edge-07-1g.whitenw.net:20004?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ligastavok.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&spx=%2F&fp=firefox",
+      "host": "sub-edge-07-1g.whitenw.net",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://6c2f5c48-5374-44d4-a53e-a267554dbf5a@sub-edge-07-1g.whitenw.net:20004?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ligastavok.ru&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&spx=%2F&fp=safari",
+      "host": "sub-edge-07-1g.whitenw.net",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://ada7e824-5efe-46f9-bbe9-0568f7798800@82.202.180.130:443?encryption=none&fp=firefox&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=api-05.maxcdn.lc&spx=%2F&type=grpc",
+      "host": "82.202.180.130",
       "tcp_ok": false,
       "l7_ok": false,
       "ip_echo_ok": false,
@@ -284,7 +327,7 @@
       "reason": "tcp_closed_or_filtered"
     },
     {
-      "base": "vless://9fd5cf47-0205-47ea-944c-38194b0a5db4@31.177.111.156:443?alpn=http%2F1.1&encryption=none&fp=android&host=31.177.111.156&path=%2Fstatic%2Fevents%2F91b3d224a202%2F&security=tls&sni=31.177.111.156&type=ws",
+      "base": "vless://d7bf61ac-7bef-452e-9359-c09cb53a25a4@31.177.111.156:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=31.177.111.156&path=%2Fstatic%2Fevents%2F91b3d224a202%2F&security=tls&sni=31.177.111.156&type=ws",
       "host": "31.177.111.156",
       "tcp_ok": true,
       "l7_ok": false,
@@ -294,8 +337,8 @@
       "reason": "skip_mobile_not_in_whitelist"
     },
     {
-      "base": "vless://9fd5cf47-0205-47ea-944c-38194b0a5db4@31.177.111.156:443?encryption=none&fp=firefox&path=%2Fstatic%2Fevents%2F91b3d224a202%2F&security=tls&sni=31.177.111.156&type=ws",
-      "host": "31.177.111.156",
+      "base": "vless://d7bf61ac-7bef-452e-9359-c09cb53a25a4@45.9.24.170:443?alpn=http%2F1.1&encryption=none&fp=firefox&host=45.9.24.170&path=%2Fuseraction%2Fmetrics%2F7d59a48ab1bc%2F&security=tls&sni=45.9.24.170&type=ws",
+      "host": "45.9.24.170",
       "tcp_ok": true,
       "l7_ok": false,
       "ip_echo_ok": false,
@@ -304,27 +347,7 @@
       "reason": "skip_mobile_not_in_whitelist"
     },
     {
-      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=edge",
-      "host": "slimelk.com",
-      "tcp_ok": false,
-      "l7_ok": false,
-      "ip_echo_ok": false,
-      "server_stats_ok": false,
-      "confidence": 5,
-      "reason": "tcp_closed_or_filtered"
-    },
-    {
-      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=firefox",
-      "host": "slimelk.com",
-      "tcp_ok": false,
-      "l7_ok": false,
-      "ip_echo_ok": false,
-      "server_stats_ok": false,
-      "confidence": 5,
-      "reason": "tcp_closed_or_filtered"
-    },
-    {
-      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=ios",
+      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&security=tls&sni=dearsail.com&type=xhttp&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=ios",
       "host": "slimelk.com",
       "tcp_ok": true,
       "l7_ok": false,
@@ -334,17 +357,7 @@
       "reason": "skip_mobile_not_in_whitelist"
     },
     {
-      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?encryption=none&type=xhttp&security=tls&sni=dearsail.com&alpn=http%2F1.1%2Ch2&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&fp=safari",
-      "host": "slimelk.com",
-      "tcp_ok": true,
-      "l7_ok": false,
-      "ip_echo_ok": false,
-      "server_stats_ok": false,
-      "confidence": 10,
-      "reason": "skip_mobile_not_in_whitelist"
-    },
-    {
-      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?type=xhttp&security=tls&sni=dearsail.com&path=%2Fapi%2Fv1%2Fupload&host=dearsail.com&mode=auto&fp=edge",
+      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@slimelk.com:443?mode=auto&path=%2Fapi%2Fv1%2Fupload&security=tls&alpn=http%2F1.1%2Ch2&encryption=none&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%2264-128%22%2C%22maxConcurrency%22%3A%2216-32%22%2C%22maxConnections%22%3A0%7D%2C%22xPaddingBytes%22%3A%22100-1000%22%2C%22scMaxEachPostBytes%22%3A1000000%2C%22scMinPostsIntervalMs%22%3A30%7D&insecure=0&host=dearsail.com&type=xhttp&allowInsecure=0&sni=dearsail.com&fp=safari",
       "host": "slimelk.com",
       "tcp_ok": false,
       "l7_ok": false,
@@ -354,8 +367,18 @@
       "reason": "tcp_closed_or_filtered"
     },
     {
-      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?encryption=none&type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=ios",
+      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?encryption=none&type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=android",
       "host": "smallyak.com",
+      "tcp_ok": false,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 5,
+      "reason": "tcp_closed_or_filtered"
+    },
+    {
+      "base": "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?mode=packet-up&path=%2F&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&type=xhttp&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&fp=android",
+      "host": "r7.pythonmakemigreat.wiki",
       "tcp_ok": true,
       "l7_ok": false,
       "ip_echo_ok": false,
@@ -364,8 +387,38 @@
       "reason": "skip_mobile_not_in_whitelist"
     },
     {
-      "base": "vless://69776f37-933a-40ab-b77b-cf13dd46f6d2@service.13sub.top:2053?type=raw&security=reality&flow=xtls-rprx-vision&pbk=Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ&sid=a552d938ab06951e&sni=www.ozon.ru&fp=firefox",
-      "host": "service.13sub.top",
+      "base": "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?mode=packet-up&path=%2F&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&type=xhttp&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&fp=chrome",
+      "host": "r7.pythonmakemigreat.wiki",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?mode=packet-up&path=%2F&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&type=xhttp&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&fp=edge",
+      "host": "r7.pythonmakemigreat.wiki",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?mode=packet-up&path=%2F&security=reality&encryption=none&extra=%7B%22xmux%22%3A%7B%22maxConnections%22%3A3%7D%2C%22xPaddingBytes%22%3A%22100-500%22%2C%22scMaxBufferedPosts%22%3A10%2C%22scMaxEachPostBytes%22%3A%22500000-1000000%22%2C%22scMinPostsIntervalMs%22%3A%2220-40%22%7D&pbk=QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI&spx=%2F&type=xhttp&sni=cdn.study.golangwikito.cfd&sid=40a4b9403abe554c&fp=firefox",
+      "host": "r7.pythonmakemigreat.wiki",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 10,
+      "reason": "skip_mobile_not_in_whitelist"
+    },
+    {
+      "base": "vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.78.181:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7&fp=chrome",
+      "host": "195.2.78.181",
       "tcp_ok": false,
       "l7_ok": false,
       "ip_echo_ok": false,
@@ -374,8 +427,8 @@
       "reason": "dead_or_timeout"
     },
     {
-      "base": "vless://69776f37-933a-40ab-b77b-cf13dd46f6d2@service.13sub.top:2053?type=raw&security=reality&flow=xtls-rprx-vision&pbk=Fl8YuVqJjjyzlCsbzAaTAL3gLT67QJbdA-uvjPEIOAQ&sid=a552d938ab06951e&sni=www.ozon.ru&fp=safari",
-      "host": "service.13sub.top",
+      "base": "vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.78.181:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7&fp=edge",
+      "host": "195.2.78.181",
       "tcp_ok": false,
       "l7_ok": false,
       "ip_echo_ok": false,
@@ -384,8 +437,8 @@
       "reason": "dead_or_timeout"
     },
     {
-      "base": "trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=firefox",
-      "host": "suzdal-divan.xrent.cloud",
+      "base": "vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.78.181:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7&fp=firefox",
+      "host": "195.2.78.181",
       "tcp_ok": false,
       "l7_ok": false,
       "ip_echo_ok": false,
@@ -394,14 +447,57 @@
       "reason": "dead_or_timeout"
     },
     {
-      "base": "trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=edge",
-      "host": "185.86.145.142",
+      "base": "vless://31d645f1-1bda-455e-9d2d-28ab94ab2972@195.2.78.181:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=dzen.ru&pbk=B5GJzdp2Aj_6CaejIBBpAqbGxe8EBupTj1dbRErbOig&sid=fc8ad4c8bcdf2be7&fp=safari",
+      "host": "195.2.78.181",
       "tcp_ok": false,
       "l7_ok": false,
       "ip_echo_ok": false,
       "server_stats_ok": false,
       "confidence": 5,
       "reason": "dead_or_timeout"
+    },
+    {
+      "base": "vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=chrome&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws",
+      "host": "185.86.145.118",
+      "tcp_ok": true,
+      "l7_ok": true,
+      "ip_echo_ok": true,
+      "server_stats_ok": true,
+      "confidence": 90,
+      "latency_ms": 299,
+      "server_stats": {
+        "enabled": false
+      }
+    },
+    {
+      "base": "vless://421aa2af-4d9b-4d1a-a1f9-4b6b1fc98ee8@37.143.15.49:443?security=tls&sni=node107.rushtaxi.ru&type=grpc&serviceName=grpc&mode=gun&fp=edge",
+      "host": "37.143.15.49",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 25,
+      "reason": "l7_reject_confirmed"
+    },
+    {
+      "base": "vless://421aa2af-4d9b-4d1a-a1f9-4b6b1fc98ee8@37.143.15.49:443?security=tls&sni=node107.rushtaxi.ru&type=grpc&serviceName=grpc&mode=gun&fp=firefox",
+      "host": "37.143.15.49",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 25,
+      "reason": "l7_reject_confirmed"
+    },
+    {
+      "base": "vless://421aa2af-4d9b-4d1a-a1f9-4b6b1fc98ee8@37.143.15.49:443?security=tls&sni=node107.rushtaxi.ru&type=grpc&serviceName=grpc&mode=gun&fp=ios",
+      "host": "37.143.15.49",
+      "tcp_ok": true,
+      "l7_ok": false,
+      "ip_echo_ok": false,
+      "server_stats_ok": false,
+      "confidence": 25,
+      "reason": "l7_reject_confirmed"
     }
   ]
 }
