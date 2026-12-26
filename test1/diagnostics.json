@@ -1,24 +1,108 @@
 {
   "codes": {
-    "tcp-open-but-l7-block": 1,
-    "probable-provider-dpi": 1,
+    "tcp-open-but-l7-block": 0,
+    "probable-provider-dpi": 0,
     "uuid-rejected": 0,
-    "wl-deny": 0,
-    "ip-block": 0
+    "wl-deny": 18,
+    "ip-block": 5
   },
   "samples": {
-    "probable-provider-dpi": [
+    "ip-block": [
       {
-        "base": "vless://14bc4f7c-eadd-4070-b75e-658d40c2afc7@185.86.145.50:10488?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&security=reality&sid=f28145401b4f633a&sni=ligastavok.ru&type=raw",
-        "extra": "host=185.86.145.50"
+        "base": "vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=edge",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=firefox",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel&fp=ios",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://8c5fb9ca-8089-4f8a-b932-1917b02488f5@161.104.106.226:443?flow=xtls-rprx-vision&pbk=KkO9v1GnvPrIhMau4fbLOUyoEMZotKc-aMMWdEwm92A&security=reality&sid=c8007283f78bbe89&sni=office.zhaopn.xyz&type=raw&fp=chrome",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@136.234.44.66:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=edge",
+        "extra": "tcp_closed_or_filtered"
       }
     ],
-    "tcp-open-but-l7-block": [
+    "wl-deny": [
       {
-        "base": "vless://14bc4f7c-eadd-4070-b75e-658d40c2afc7@185.86.145.50:10488?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&security=reality&sid=f28145401b4f633a&sni=ligastavok.ru&type=raw",
-        "extra": "185.86.145.50"
+        "base": "vless://8c5fb9ca-8089-4f8a-b932-1917b02488f5@161.104.106.226:443?flow=xtls-rprx-vision&pbk=KkO9v1GnvPrIhMau4fbLOUyoEMZotKc-aMMWdEwm92A&security=reality&sid=c8007283f78bbe89&sni=office.zhaopn.xyz&type=raw&fp=android",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://8c5fb9ca-8089-4f8a-b932-1917b02488f5@161.104.106.226:443?flow=xtls-rprx-vision&pbk=KkO9v1GnvPrIhMau4fbLOUyoEMZotKc-aMMWdEwm92A&security=reality&sid=c8007283f78bbe89&sni=office.zhaopn.xyz&type=raw&fp=firefox",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://8c5fb9ca-8089-4f8a-b932-1917b02488f5@161.104.106.226:443?flow=xtls-rprx-vision&pbk=KkO9v1GnvPrIhMau4fbLOUyoEMZotKc-aMMWdEwm92A&security=reality&sid=c8007283f78bbe89&sni=office.zhaopn.xyz&type=raw&fp=ios",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://8c5fb9ca-8089-4f8a-b932-1917b02488f5@161.104.106.226:443?flow=xtls-rprx-vision&pbk=KkO9v1GnvPrIhMau4fbLOUyoEMZotKc-aMMWdEwm92A&security=reality&sid=c8007283f78bbe89&sni=office.zhaopn.xyz&type=raw&fp=safari",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://9f47b9cf-6704-4545-9375-1333f66bbce8@141.98.189.36:443?security=tls&sni=tr-grpc.offmode.tech&alpn=h2&type=grpc&serviceName=tr-grpc&fp=android",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://9f47b9cf-6704-4545-9375-1333f66bbce8@141.98.189.36:443?security=tls&sni=tr-grpc.offmode.tech&alpn=h2&type=grpc&serviceName=tr-grpc&fp=chrome",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://9f47b9cf-6704-4545-9375-1333f66bbce8@141.98.189.36:443?security=tls&sni=tr-grpc.offmode.tech&alpn=h2&type=grpc&serviceName=tr-grpc&fp=firefox",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://9f47b9cf-6704-4545-9375-1333f66bbce8@141.98.189.36:443?security=tls&sni=tr-grpc.offmode.tech&alpn=h2&type=grpc&serviceName=tr-grpc&fp=ios",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://9f47b9cf-6704-4545-9375-1333f66bbce8@141.98.189.36:443?security=tls&sni=tr-grpc.offmode.tech&alpn=h2&type=grpc&serviceName=tr-grpc&fp=qq",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@109.196.103.185:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=android",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@109.196.103.185:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=chrome",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@109.196.103.185:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=firefox",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@109.196.103.185:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=qq",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@109.196.103.185:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=safari",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@136.234.44.66:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=android",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@136.234.44.66:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=chrome",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@136.234.44.66:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=firefox",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://dca9f3da-cb53-4be7-8805-637424f7437d@136.234.44.66:443?security=tls&sni=api-t1.roundtable-conf.com&alpn=h2&type=xhttp&host=potent.tuzvpn.com&path=%2FVLSpdG9k&mode=stream-one&fp=qq",
+        "extra": "skip_mobile_not_in_whitelist"
       }
     ]
   },
-  "generated_at_utc": "2026-12-26T19:13:40.734896+00:00"
+  "generated_at_utc": "2026-12-26T23:15:03.980600+00:00"
 }
