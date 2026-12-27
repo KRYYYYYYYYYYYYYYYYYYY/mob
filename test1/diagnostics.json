@@ -1,84 +1,152 @@
 {
   "codes": {
-    "tcp-open-but-l7-block": 0,
-    "probable-provider-dpi": 0,
+    "tcp-open-but-l7-block": 1,
+    "probable-provider-dpi": 1,
     "uuid-rejected": 0,
-    "wl-deny": 16,
-    "ip-block": 1
+    "wl-deny": 19,
+    "ip-block": 12
   },
   "samples": {
+    "ip-block": [
+      {
+        "base": "vless://f54d4410-29da-4de9-b815-a27630ebddb8@185.86.145.141:20001?encryption=none&flow=xtls-rprx-vision&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&security=reality&sid=4326&sni=onf.ru&type=raw&fp=safari",
+        "extra": "dead_or_timeout"
+      },
+      {
+        "base": "vless://0aaafbdc-d703-40f4-b014-2102008f1235@d25a96g.msk1.safetunn.shop:443?type=grpc&security=reality&pbk=Fl62wnR1_qvDseDNr1rCWd-niC7deSm1Jv_FXE9OnQI&sid=890a27b8ffcdb47b&sni=d25a96g.msk1.safetunn.shop&serviceName=d69d255e3d5d&spx=%2F&fp=chrome",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=android",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=ios",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://2120334c-daf3-4856-be8a-80e45c86cfa5@5.23.53.133:453?security=tls&sni=s13.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=safari",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=edge",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://0658574f-ae36-4b4f-8adc-36d673d81bde@31.177.111.185:8373?encryption=none&extra=null&fp=firefox&mode=auto&path=%2Fwhite%2F5821%2F&pbk=cQGd8v-vrw5TE7hYUyyhY0v7C9X3kPzBxD4U7Mm-KV4&security=reality&sid=102de9731e499232&sni=api.dobro.ru&type=xhttp",
+        "extra": "dead_or_timeout"
+      },
+      {
+        "base": "trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=android",
+        "extra": "dead_or_timeout"
+      },
+      {
+        "base": "trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=edge",
+        "extra": "dead_or_timeout"
+      },
+      {
+        "base": "vless://0658574f-ae36-4b4f-8adc-36d673d81bde@185.103.100.210:443?flow=xtls-rprx-vision&security=reality&sni=ru-05.cxdx.ru&pbk=tYaUL70fORUuRuK2sTkvSUT_ax6ZEuSk6G7tGHWuRDs&sid=b4e781ca09585b4d&fp=android",
+        "extra": "dead_or_timeout"
+      }
+    ],
     "wl-deny": [
       {
-        "base": "vless://70846b91-caf2-4372-ac6b-f767879dd3a9@82.202.176.138:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=api-01.maxcdn.cx&spx=%2F&type=grpc",
+        "base": "vless://0aaafbdc-d703-40f4-b014-2102008f1235@d25a96g.msk1.safetunn.shop:443?type=grpc&security=reality&pbk=Fl62wnR1_qvDseDNr1rCWd-niC7deSm1Jv_FXE9OnQI&sid=890a27b8ffcdb47b&sni=d25a96g.msk1.safetunn.shop&serviceName=d69d255e3d5d&spx=%2F&fp=android",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://70846b91-caf2-4372-ac6b-f767879dd3a9@82.202.176.138:443?encryption=none&fp=firefox&mode=gun&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=api-01.maxcdn.cx&type=grpc",
+        "base": "vless://0aaafbdc-d703-40f4-b014-2102008f1235@d25a96g.msk1.safetunn.shop:443?type=grpc&security=reality&pbk=Fl62wnR1_qvDseDNr1rCWd-niC7deSm1Jv_FXE9OnQI&sid=890a27b8ffcdb47b&sni=d25a96g.msk1.safetunn.shop&serviceName=d69d255e3d5d&spx=%2F&fp=firefox",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.241:443?encryption=none&type=xhttp&security=tls&sni=fr.sdssv-vid.online&path=%2Fdata%2F31d3c3&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=android",
+        "base": "vless://0aaafbdc-d703-40f4-b014-2102008f1235@d25a96g.msk1.safetunn.shop:443?type=grpc&security=reality&pbk=Fl62wnR1_qvDseDNr1rCWd-niC7deSm1Jv_FXE9OnQI&sid=890a27b8ffcdb47b&sni=d25a96g.msk1.safetunn.shop&serviceName=d69d255e3d5d&spx=%2F&fp=ios",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.241:443?encryption=none&type=xhttp&security=tls&sni=fr.sdssv-vid.online&path=%2Fdata%2F31d3c3&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=firefox",
+        "base": "vless://0aaafbdc-d703-40f4-b014-2102008f1235@d25a96g.msk1.safetunn.shop:443?type=grpc&security=reality&pbk=Fl62wnR1_qvDseDNr1rCWd-niC7deSm1Jv_FXE9OnQI&sid=890a27b8ffcdb47b&sni=d25a96g.msk1.safetunn.shop&serviceName=d69d255e3d5d&spx=%2F&fp=safari",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.241:443?encryption=none&type=xhttp&security=tls&sni=fr.sdssv-vid.online&path=%2Fdata%2F31d3c3&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=ios",
+        "base": "vless://1cdf0464-f4f9-44a0-84b9-4e5056b0b678@45.11.27.150:9443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=abH4b9yEL7YcPJ0MZI82N-L2Ej-YYSZjfvq5XfQSwGU&security=reality&sni=billing.xmove-play.top&type=raw",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.241:443?encryption=none&type=xhttp&security=tls&sni=fr.sdssv-vid.online&path=%2Fdata%2F31d3c3&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=qq",
+        "base": "vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=firefox",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.68:443?encryption=none&type=xhttp&security=tls&sni=de.bimbum.online&path=%2Fcdn%2F8ca25a&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=android",
+        "base": "vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=ios",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.68:443?encryption=none&type=xhttp&security=tls&sni=de.bimbum.online&path=%2Fcdn%2F8ca25a&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=chrome",
+        "base": "vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=qq",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.68:443?encryption=none&type=xhttp&security=tls&sni=de.bimbum.online&path=%2Fcdn%2F8ca25a&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=firefox",
+        "base": "vless://8bd5c3e1-1bba-4a01-9e4d-2e6b134462fd@5.42.106.78:10443?flow=xtls-rprx-vision&security=tls&sni=mart.de-popular-cars.bar&alpn=h2%2Chttp%2F1.1&fp=safari",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.68:443?encryption=none&type=xhttp&security=tls&sni=de.bimbum.online&path=%2Fcdn%2F8ca25a&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=qq",
+        "base": "vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.68:443?encryption=none&type=xhttp&security=tls&sni=de.bimbum.online&path=%2Fcdn%2F8ca25a&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=safari",
+        "base": "vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=edge",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@rrr.game-boy.space:443?encryption=none&type=xhttp&security=tls&sni=rrr.game-boy.space&path=%2Fmedia%2Fe1c76c&host=rrr.game-boy.space&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22120-300%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=android",
+        "base": "vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@rrr.game-boy.space:443?encryption=none&type=xhttp&security=tls&sni=rrr.game-boy.space&path=%2Fmedia%2Fe1c76c&host=rrr.game-boy.space&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22120-300%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=chrome",
+        "base": "vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=qq",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@rrr.game-boy.space:443?encryption=none&type=xhttp&security=tls&sni=rrr.game-boy.space&path=%2Fmedia%2Fe1c76c&host=rrr.game-boy.space&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22120-300%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=firefox",
+        "base": "vless://e3566ae8-4934-4ae1-a285-675b71fce80c@94.241.142.35:455?security=tls&sni=s15.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=safari",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@rrr.game-boy.space:443?encryption=none&type=xhttp&security=tls&sni=rrr.game-boy.space&path=%2Fmedia%2Fe1c76c&host=rrr.game-boy.space&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22120-300%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=qq",
+        "base": "vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=chrome",
         "extra": "skip_mobile_not_in_whitelist"
       },
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@rrr.game-boy.space:443?encryption=none&type=xhttp&security=tls&sni=rrr.game-boy.space&path=%2Fmedia%2Fe1c76c&host=rrr.game-boy.space&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A30%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22120-300%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=safari",
+        "base": "vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=firefox",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=ios",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=qq",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://e6bc1440-4971-4bd2-a2e0-b4fdea03f889@200.169.180.99:453?security=tls&sni=s11.24buratino.ru&alpn=h2&type=grpc&serviceName=buratino&fp=safari",
         "extra": "skip_mobile_not_in_whitelist"
       }
     ],
-    "ip-block": [
+    "probable-provider-dpi": [
       {
-        "base": "vless://91a840e8-f33e-42f4-8d82-1612ec893581@79.137.192.241:443?encryption=none&type=xhttp&security=tls&sni=fr.sdssv-vid.online&path=%2Fdata%2F31d3c3&mode=auto&extra=%7B%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A%220%22%2C%22maxConnections%22%3A%221%22%2C%22hKeepAlivePeriod%22%3A15%2C%22hMaxRequestTimes%22%3A%22300-600%22%2C%22hMaxReusableSecs%22%3A%22900-1800%22%7D%2C%22noSSEHeader%22%3Atrue%2C%22uplinkHTTPMethod%22%3A%22POST%22%2C%22uplinkDataPlacement%22%3A%22body%22%2C%22scStreamUpServerSecs%22%3A%2260-180%22%7D&fp=safari",
-        "extra": "tcp_closed_or_filtered"
+        "base": "vless://0658574f-ae36-4b4f-8adc-36d673d81bde@185.103.100.210:443?flow=xtls-rprx-vision&security=reality&sni=ru-05.cxdx.ru&pbk=tYaUL70fORUuRuK2sTkvSUT_ax6ZEuSk6G7tGHWuRDs&sid=b4e781ca09585b4d&fp=chrome",
+        "extra": "host=185.103.100.210"
+      }
+    ],
+    "tcp-open-but-l7-block": [
+      {
+        "base": "vless://0658574f-ae36-4b4f-8adc-36d673d81bde@185.103.100.210:443?flow=xtls-rprx-vision&security=reality&sni=ru-05.cxdx.ru&pbk=tYaUL70fORUuRuK2sTkvSUT_ax6ZEuSk6G7tGHWuRDs&sid=b4e781ca09585b4d&fp=chrome",
+        "extra": "185.103.100.210"
       }
     ]
   },
-  "generated_at_utc": "2026-12-27T10:49:38.336564+00:00"
+  "generated_at_utc": "2026-12-27T17:12:49.356053+00:00"
 }
