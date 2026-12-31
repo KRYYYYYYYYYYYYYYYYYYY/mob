@@ -1,120 +1,88 @@
 {
   "codes": {
-    "tcp-open-but-l7-block": 5,
-    "probable-provider-dpi": 5,
+    "tcp-open-but-l7-block": 2,
+    "probable-provider-dpi": 2,
     "uuid-rejected": 0,
-    "wl-deny": 10,
-    "ip-block": 5
+    "wl-deny": 5,
+    "ip-block": 8
   },
   "samples": {
     "ip-block": [
       {
-        "base": "vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=android",
-        "extra": "dead_or_timeout"
-      },
-      {
-        "base": "vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=qq",
-        "extra": "dead_or_timeout"
-      },
-      {
-        "base": "vless://e680b3db-0157-46b3-a85e-de7a8c58f781@82.202.177.155:443?encryption=none&fp=chrome&mode=gun&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=api-01.maxcdn.lc&type=grpc",
+        "base": "vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=safari",
         "extra": "tcp_closed_or_filtered"
       },
       {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=chrome",
-        "extra": "dead_or_timeout"
+        "base": "vless://f54d4410-29da-4de9-b815-a27630ebddb8@185.86.145.141:20001?encryption=none&flow=xtls-rprx-vision&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&security=reality&sid=4326&sni=onf.ru&type=raw&fp=chrome",
+        "extra": "tcp_closed_or_filtered"
       },
       {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=ios",
-        "extra": "dead_or_timeout"
+        "base": "vless://8ab59fdd-12fb-4765-86c9-14b7276c2cfd@31.177.111.143:8460?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=kSIilwzhpjVBaAGcUlK9OAK34YWM_optPyYIq3F1Tx8&security=reality&sid=e7641e405610e79d&sni=elm-lane.packgauss.com&type=raw",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=android",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=chrome",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=edge",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=firefox",
+        "extra": "tcp_closed_or_filtered"
+      },
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@188.68.220.111:443?security=tls&sni=ru1.node.aleque.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ru1.node.aleque.net&path=%2Frw&fp=ios",
+        "extra": "tcp_closed_or_filtered"
+      }
+    ],
+    "wl-deny": [
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?security=tls&sni=ro.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ro.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fro&fp=edge",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?security=tls&sni=ro.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ro.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fro&fp=firefox",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?security=tls&sni=ro.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ro.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fro&fp=ios",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?security=tls&sni=ro.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ro.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fro&fp=qq",
+        "extra": "skip_mobile_not_in_whitelist"
+      },
+      {
+        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@81.163.26.47:443?security=tls&sni=ro.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=ro.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fro&fp=safari",
+        "extra": "skip_mobile_not_in_whitelist"
       }
     ],
     "probable-provider-dpi": [
       {
-        "base": "vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=chrome",
-        "extra": "host=185.86.147.237"
-      },
-      {
-        "base": "vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=firefox",
-        "extra": "host=185.86.147.237"
-      },
-      {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=edge",
+        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=android",
         "extra": "host=185.86.147.85"
       },
       {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=firefox",
-        "extra": "host=185.86.147.85"
-      },
-      {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=qq",
+        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=safari",
         "extra": "host=185.86.147.85"
       }
     ],
     "tcp-open-but-l7-block": [
       {
-        "base": "vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=chrome",
-        "extra": "185.86.147.237"
-      },
-      {
-        "base": "vless://d50399b4-6a8b-4487-8fff-3fe4b95147fd@185.86.147.237:9445?flow=xtls-rprx-vision&security=reality&sni=ivi.ru&pbk=8UgEDCcrV0PFGoiAzDkx8R47JDtZ4TrWmZPNMJw7_Qw&sid=6f17e70fd27d20f6&fp=firefox",
-        "extra": "185.86.147.237"
-      },
-      {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=edge",
+        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=android",
         "extra": "185.86.147.85"
       },
       {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=firefox",
+        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=safari",
         "extra": "185.86.147.85"
-      },
-      {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@185.86.147.85:9443?encryption=none&flow=xtls-rprx-vision&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&security=reality&sid=a72e90b4&sni=smotrim.ru&type=raw&fp=qq",
-        "extra": "185.86.147.85"
-      }
-    ],
-    "wl-deny": [
-      {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=android",
-        "extra": "skip_mobile_not_in_whitelist"
-      },
-      {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=chrome",
-        "extra": "skip_mobile_not_in_whitelist"
-      },
-      {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=edge",
-        "extra": "skip_mobile_not_in_whitelist"
-      },
-      {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=firefox",
-        "extra": "skip_mobile_not_in_whitelist"
-      },
-      {
-        "base": "vless://06285b43-b428-4512-9e49-715154406d4a@fsdfgdfgr3.whitenw.net:9443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=smotrim.ru&pbk=hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc&sid=a72e90b4&spx=%2F&fp=ios",
-        "extra": "skip_mobile_not_in_whitelist"
-      },
-      {
-        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@37.233.80.106:443?security=tls&sni=us.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=us.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fus&fp=chrome",
-        "extra": "skip_mobile_not_in_whitelist"
-      },
-      {
-        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@37.233.80.106:443?security=tls&sni=us.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=us.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fus&fp=edge",
-        "extra": "skip_mobile_not_in_whitelist"
-      },
-      {
-        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@37.233.80.106:443?security=tls&sni=us.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=us.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fus&fp=firefox",
-        "extra": "skip_mobile_not_in_whitelist"
-      },
-      {
-        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@37.233.80.106:443?security=tls&sni=us.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=us.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fus&fp=ios",
-        "extra": "skip_mobile_not_in_whitelist"
-      },
-      {
-        "base": "vless://bbc9327b-666a-42c2-b6df-0e41f4ca2322@37.233.80.106:443?security=tls&sni=us.node.aleque-cdn.net&alpn=h2%2Chttp%2F1.1&type=ws&host=us.node.aleque-cdn.net&path=%2Fentry%2Faleque%2Fus&fp=qq",
-        "extra": "skip_mobile_not_in_whitelist"
       }
     ]
   },
-  "generated_at_utc": "2026-12-31T07:34:20.721522+00:00"
+  "generated_at_utc": "2026-12-31T15:54:20.735050+00:00"
 }
